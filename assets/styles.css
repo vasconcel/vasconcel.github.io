@@ -18,6 +18,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Transição nativa entre páginas (progressiva: ignorada em navegadores sem suporte) */
+@view-transition {
+  navigation: auto;
+}
+
 body {
   margin: 0;
   min-height: 100dvh;
@@ -253,8 +258,25 @@ html.has-reveal .reveal.is-visible {
   transform: translateY(0);
 }
 
+/* Entrada inicial do conteúdo acima da dobra (somente com JS e sem reduced motion) */
+/* Estado inicial sem transição: o fade só começa quando .is-entered é aplicado */
+html.has-enter .enter {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: none;
+}
+
+html.has-enter .enter.is-entered {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 520ms ease-out,
+    transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 section[id],
-header[id] {
+header[id],
+main[id] {
   scroll-margin-top: var(--nav-offset);
 }
 
@@ -634,6 +656,12 @@ header[id] {
   color: var(--color-muted);
 }
 
+/* Item órfão da última linha ocupa a faixa inteira, sem buraco assimétrico */
+.profile-links a:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
 /* Card lateral de resumo técnico na página de serviços */
 .service-brief {
   gap: var(--space-3);
@@ -688,12 +716,15 @@ header[id] {
 
 .proof-list {
   display: grid;
-  gap: 1px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  background: var(--color-border);
+  background: var(--color-surface);
   box-shadow: var(--shadow-card);
   overflow: hidden;
+}
+
+.proof-list li + li {
+  border-top: 1px solid var(--color-border);
 }
 
 .proof-list li {
@@ -1489,7 +1520,7 @@ a:hover {
   }
 
   .hero {
-    padding-block: var(--space-12) var(--space-8);
+    padding-block: clamp(3rem, 5vw, 4rem) var(--space-6);
   }
 
   .hero-grid {
@@ -1526,9 +1557,25 @@ a:hover {
   }
 }
 
+/* Notebooks baixos (768px–800px): Hero + faixa .proof inteiros na dobra */
+@media (min-width: 48rem) and (max-height: 50rem) {
+  .hero {
+    padding-block: 2.75rem var(--space-4);
+  }
+
+  .proof {
+    padding-block: var(--space-3);
+  }
+}
+
 @media (min-width: 56rem) {
   .proof-list {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .proof-list li + li {
+    border-top: 0;
+    border-left: 1px solid var(--color-border);
   }
 
   .research-index {
@@ -1580,6 +1627,10 @@ a:hover {
    13. ACCESSIBILITY PREFERENCES / REDUCED MOTION
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
   html {
     scroll-behavior: auto;
   }
@@ -1609,9 +1660,21 @@ a:hover {
     transform: none;
     transition: none;
   }
+
+  html.has-enter .enter,
+  html.has-enter .enter.is-entered {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 @media (forced-colors: active) {
+  html.has-enter .enter {
+    opacity: 1;
+    transform: none;
+  }
+
   .hero-title {
     background: none;
     color: CanvasText;
@@ -1661,6 +1724,13 @@ a:hover {
   body {
     background-image: none;
     font-size: 10.5pt;
+  }
+
+  html.has-enter .enter,
+  html.has-enter .enter.is-entered {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 
   .hero::before,

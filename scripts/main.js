@@ -164,18 +164,29 @@
     var target = document.getElementById(hash.slice(1));
     if (!target) return;
     e.preventDefault();
+    skipEnter();
     if (a.closest(".nav-links")) setActive(hash.slice(1));
     revealThrough(target);
     goTo(target);
-    if (history.pushState) history.pushState(null, "", hash);
+    /* Evita empilhar estados repetidos e mantém URL/scroll em sincronia */
+    if (history.pushState && window.location.hash !== hash) history.pushState(null, "", hash);
   });
 
   window.addEventListener("popstate", function () {
     var id = window.location.hash.slice(1);
     var target = id ? document.getElementById(id) : null;
-    if (target) goTo(target);
-    else window.scrollTo(0, 0);
+    skipEnter();
+    if (target) {
+      revealThrough(target);
+      goTo(target);
+    } else {
+      setActive("");
+      window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    }
+    syncActiveSection();
   });
+
+  window.addEventListener("hashchange", skipEnter);
 
   /* ---------- 5. Fallback do retrato ---------- */
   var portrait = document.querySelector(".portrait-img");
@@ -284,6 +295,107 @@
     revealHashTarget();
     window.addEventListener("load", revealHashTarget);
   }
+
+  /* ---------- 6b. Entrada inicial (acima da dobra) ---------- */
+  var enterTargets = [];
+  var enterStarted = false;
+  var enterVisible = false;
+  var enterTimer = null;
+  var enterCleanupTimer = null;
+
+  function addEnterGroup(selectors, delay) {
+    selectors.forEach(function (selector) {
+      var element = document.querySelector(selector);
+      if (!element) return;
+      element.style.transitionDelay = delay + "ms";
+      enterTargets.push(element);
+    });
+  }
+
+  function onEnterScroll() {
+    if (window.scrollY >= 40) skipEnter();
+  }
+
+  function finishEnter() {
+    if (enterTimer) {
+      window.clearTimeout(enterTimer);
+      enterTimer = null;
+    }
+    if (enterCleanupTimer) {
+      window.clearTimeout(enterCleanupTimer);
+      enterCleanupTimer = null;
+    }
+    window.removeEventListener("hashchange", skipEnter);
+    window.removeEventListener("scroll", onEnterScroll);
+    if (!enterTargets.length) return;
+    enterTargets.forEach(function (element) {
+      element.classList.remove("enter", "is-entered");
+      element.style.transitionDelay = "";
+    });
+    enterTargets = [];
+    root.classList.remove("has-enter");
+  }
+
+  function markEntered() {
+    if (!enterStarted || enterVisible) return;
+    enterVisible = true;
+    if (enterTimer) {
+      window.clearTimeout(enterTimer);
+      enterTimer = null;
+    }
+    enterTargets.forEach(function (element) {
+      element.classList.add("is-entered");
+    });
+    /* Limpeza após a cascata (280ms) + maior duração (720ms) */
+    enterCleanupTimer = window.setTimeout(finishEnter, 1150);
+  }
+
+  function skipEnter() {
+    if (!enterStarted) return;
+    markEntered();
+    finishEnter();
+  }
+
+  function startEnter() {
+    if (reduceMotion || !window.requestAnimationFrame) return;
+    if (window.scrollY >= 40) return;
+    var hash = window.location.hash.slice(1);
+    /* Link direto para seção: nada de espera, tudo aparece imediatamente */
+    if (hash && hash !== "top" && document.getElementById(hash)) return;
+
+    if (document.body.classList.contains("page-services")) {
+      addEnterGroup([".hero--services .hero-copy .kicker", ".hero--services .hero-copy .hero-title"], 0);
+      addEnterGroup([".hero--services .hero-copy .hero-statement", ".hero--services .hero-copy .hero-focus"], 60);
+      addEnterGroup([".hero--services .hero-copy .hero-actions", ".service-brief-kicker"], 120);
+      addEnterGroup([".service-brief-list"], 180);
+      addEnterGroup([".service-brief-links"], 230);
+    } else {
+      addEnterGroup([".hero-copy .kicker", ".hero-copy .hero-title", ".hero-copy .hero-role"], 0);
+      addEnterGroup([".hero-copy .hero-statement", ".hero-copy .hero-focus"], 60);
+      addEnterGroup([".hero-copy .hero-actions", ".hero-aside"], 120);
+      Array.prototype.slice.call(document.querySelectorAll(".proof-list li")).forEach(function (element, index) {
+        element.style.transitionDelay = 180 + index * 50 + "ms";
+        enterTargets.push(element);
+      });
+    }
+
+    if (!enterTargets.length) return;
+    enterStarted = true;
+    root.classList.add("has-enter");
+    enterTargets.forEach(function (element) {
+      element.classList.add("enter");
+    });
+
+    /* rAF -> rAF: um frame com o estado inicial antes de aplicar o final */
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(markEntered);
+    });
+    /* Segurança: aba em segundo plano pode não disparar rAF */
+    enterTimer = window.setTimeout(markEntered, 600);
+    window.addEventListener("scroll", onEnterScroll, { passive: true });
+  }
+
+  startEnter();
 
   /* ---------- 7. Copiar e-mail ---------- */
   function legacyCopy(text) {
