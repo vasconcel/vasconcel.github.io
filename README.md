@@ -20,7 +20,7 @@ sources below.
 | `pt/index.html` | Generated Portuguese home page. |
 | `services/index.html` | Generated English services page. |
 | `pt/servicos/index.html` | Generated Portuguese services page. |
-| `assets/` | Stylesheet, favicon, portrait, Open Graph image and legacy media. |
+| `assets/` | Stylesheet, favicon, portrait (`profile.jpeg`) and Open Graph image. |
 | `scripts/main.js` | Progressive enhancement: theme toggle with `localStorage`, scroll spy/reveal and anchor navigation. |
 
 Generated HTML files are committed because GitHub Pages serves them directly.
@@ -54,8 +54,6 @@ in-page navigation consistent with production.
 
 - `engineering.html` is a legacy redirect stub kept for old inbound links; it is
   not part of the generated site and should remain untouched.
-- `assets/profile2.jpg` is an unreferenced alternate portrait. Kept deliberately
-  pending a manual decision; do not use it without reviewing the portrait in use.
 
 ## Deployment
 

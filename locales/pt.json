@@ -1,8 +1,8 @@
 {
   "html_lang": "pt-BR",
   "og_locale": "pt_BR",
-  "page_title": "Gabriel V. Silva",
-  "meta_description": "Gabriel V. Silva é bolsista de iniciação científica (PIBIC/CNPq) na UFCA, atuando em Engenharia de Software Empírica, métodos qualitativos de pesquisa, síntese de evidências e software aberto de pesquisa.",
+  "page_title": "Gabriel Vasconcelos",
+  "meta_description": "Gabriel Vasconcelos é bolsista de iniciação científica (PIBIC/CNPq) na UFCA, atuando em Engenharia de Software Empírica, métodos qualitativos de pesquisa, síntese de evidências e software aberto de pesquisa.",
   "og_description": "Engenharia de Software Empírica · Métodos Qualitativos · Síntese de Evidências · Ciência Aberta · Software de Pesquisa",
   "jsonld_job_title": "Bolsista de Iniciação Científica (PIBIC/CNPq)",
   "jsonld_description": "Graduando e pesquisador PIBIC/CNPq na UFCA com atuação em Engenharia de Software Empírica, métodos qualitativos, síntese de evidências e software de apoio à pesquisa.",
@@ -10,7 +10,7 @@
   "skip_link": "Ir para o conteúdo",
   "nav": {
     "aria_label": "Navegação principal",
-    "brand_aria": "Gabriel V. Silva, voltar ao topo",
+    "brand_aria": "Gabriel Vasconcelos, voltar ao topo",
     "links": [
       { "href": "#research", "label": "Abordagem" },
       { "href": "#publications", "label": "Publicações" },
@@ -32,13 +32,13 @@
     "focus_aria": "Áreas centrais",
     "focus": [
       "Reflexive Thematic Analysis",
-      "RSL / RML e Ciência Aberta",
+      "Pesquisa Qualitativa · Síntese de Evidências (MLR) e Ciência Aberta",
       "Python · Flask · Linux"
     ],
     "cta_primary": "Publicações",
     "cta_secondary": "Contato",
     "aside_aria": "Perfil e registros externos",
-    "portrait_alt": "Retrato de Gabriel V. Silva",
+    "portrait_alt": "Retrato de Gabriel Vasconcelos",
     "caption_line1": "UFCA · Brasil",
     "caption_line2": "PADIM Lab · GESID",
     "profiles_aria": "Perfis acadêmicos e técnicos"
@@ -52,9 +52,9 @@
         "link_label": "DOI"
       },
       "emse": {
-        "title": "EMSE (Aceito)",
-        "text": "Artigo de primeiro autor aceito para publicação, com artefatos abertos no Zenodo.",
-        "link_label": "Zenodo"
+        "title": "EMSE 2027",
+        "text": "Artigo de primeiro autor em acesso aberto na Empirical Software Engineering, Springer Nature (publicado online em dez/2026).",
+        "link_label": "DOI"
       },
       "datawashes": {
         "title": "dataWASHES",
@@ -77,15 +77,15 @@
         "text": "Condução de Revisões Multivocais da Literatura combinando literatura acadêmica e cinza sob protocolos auditáveis. Estruturo conjuntos de dados rastreáveis e codebooks abertos para manter decisões analíticas verificáveis."
       },
       {
-        "title": "Agenda interdisciplinar em aberto",
-        "text": "Estudos recentes investigaram recrutamento em tecnologia como domínio empírico inicial, não como limite temático fixo. Minha agenda permanece aberta a questões empíricas envolvendo engenharia de software, práticas de desenvolvimento, impactos da IA, educação em computação, sistemas de saúde e software livre."
+        "title": "Agenda de pesquisa em aberto",
+        "text": "Estudos recentes investigaram recrutamento em tecnologia como domínio empírico inicial, não como fronteira temática fixa. A agenda permanece aberta a questões empíricas em Engenharia de Software, fatores humanos, produtividade e automação, e fluxos de pesquisa e desenvolvimento assistidos por LLMs ou agentes."
       }
     ]
   },
   "publications": {
     "kicker": "[02] Publicações",
     "title": "Publicações e manuscritos",
-    "lead": "Publicações revisadas por pares, artigos aceitos e estudos secundários em andamento.",
+    "lead": "Publicações revisadas por pares e estudos secundários em andamento.",
     "status_labels": {
       "published": "Publicado",
       "accepted": "Aceito",
@@ -95,22 +95,26 @@
       "doi": "DOI",
       "arxiv": "arXiv",
       "study_page": "Página do estudo",
-      "zenodo": "Dados no Zenodo",
-      "project_page": "Página do projeto"
+      "zenodo": "Dados no Zenodo"
     },
     "items": {
-      "chase2026": {
-        "venue": "Anais da 19th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE 2026), co-localizada ao ICSE 2026.",
-        "abstract": "Estudo qualitativo com 22 engenheiros de software em início de carreira examinando mais de 470 experiências de seleção online sob a lente da Applicant Attribution-Reaction Theory (AART), sistematizando 22 padrões construtivos para processos mais centrados no candidato."
-      },
       "emse2026": {
-        "venue": "Aceito para publicação na Empirical Software Engineering.",
-        "abstract": "Investigação qualitativa sobre experiências negativas de recrutamento e seleção online relatadas por 22 profissionais brasileiros em início de carreira, identificando 25 anti-padrões em 10 temas analíticos via Reflexive Thematic Analysis e AART, com codebook aberto e painel interativo."
+        "venue": "Empirical Software Engineering (EMSE), Springer Nature · Acesso aberto (publicado online em dez/2026). DOI: 10.1007/s10664-026-11020-0.",
+        "abstract": "Entrevistas com 22 engenheiros de software em início de carreira cobrindo 470+ processos de recrutamento e seleção online, analisadas à luz da Applicant Attribution-Reaction Theory (AART). O estudo examina as fricções e falhas percebidas por candidatos e organiza 25 anti-padrões em 10 temas, com codebook aberto, artefatos no Zenodo e catálogo interativo."
+      },
+      "chase2026": {
+        "venue": "Anais da 19th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE 2026, ACM/IEEE), co-localizada ao ICSE 2026.",
+        "abstract": "Estudo qualitativo com entrevistas de 22 engenheiros de software em início de carreira examinando 470+ experiências de seleção online sob a lente da Applicant Attribution-Reaction Theory (AART). Sintetiza 22 padrões construtivos a partir de experiências positivas e expectativas dos candidatos, complementando o catálogo de anti-padrões com práticas centradas no candidato."
+      },
+      "sepec2025": {
+        "title": "Uma Visão Geral sobre o Projeto dataWASHES e sua Relação com a Extensão Universitária na UFCA",
+        "venue": "I SEPEC/UFCA, 2025. Resumo expandido publicado em português.",
+        "abstract": "Contribuição técnica na API em Python/Flask e em testes automatizados do ecossistema dataWASHES, desenvolvida em projeto de extensão da UFCA; a titularidade da plataforma permanece institucional, do GESID."
       },
       "mlr2026": {
         "title": "Revisão Multivocal da Literatura sobre Recrutamento e Seleção em Engenharia de Software",
         "venue": "Estudo secundário em andamento combinando literatura científica e cinza.",
-        "abstract": "Síntese multifonte voltada a mapear evidências acadêmicas e da prática profissional sobre contratação em Engenharia de Software, atualmente em verificação de triagem e auditoria metodológica do protocolo."
+        "abstract": "Pesquisa colaborativa do PIBIC/CNPq no PADIM Lab / GESID, sob orientação do Prof. Allysson Allex Araújo. Síntese multifonte mapeia evidências acadêmicas e da prática sobre recrutamento e seleção em Engenharia de Software por meio de um protocolo híbrido auditável humano-LLM, com artefatos abertos de reprodutibilidade."
       }
     }
   },
@@ -137,7 +141,7 @@
         "lede": "API pública de código aberto e painel web mantidos pelo GESID para acesso programático aos anais do Workshop sobre Aspectos Sociais, Humanos e Econômicos de Software (WASHES). Seu pipeline mensal coleta registros da SOL SBC, classifica resumos, atualiza citações e realiza o deploy automaticamente.",
         "attribution": "Titularidade institucional do GESID. Os resultados da plataforma são fruto de trabalho colaborativo.",
         "role_label": "Contribuições",
-        "role_text": "Construí rotas da API em Flask e testes unitários com pytest durante o projeto de extensão na UFCA. Retornei voluntariamente um ano depois para refatorar o frontend e otimizar o dashboard usando a paleta oficial do WASHES, adaptar o CitationMiner para Python e automatizar a atualização mensal de dados e o deploy, eliminando manutenção manual."
+        "role_text": "Construí rotas da API em Flask e testes unitários com pytest durante o projeto de extensão da UFCA em 2024. Retornei voluntariamente um ano depois para refatorar o frontend e otimizar o dashboard usando a paleta oficial do WASHES, adaptar o CitationMiner para Python e automatizar a atualização mensal de dados e o deploy, eliminando manutenção manual."
       }
     }
   },
@@ -155,7 +159,7 @@
           "Entrevistas semiestruturadas e verificação verbatim",
           "Revisões Multivocais da Literatura (MLR)"
         ],
-        "evidence": "CHASE 2026 · EMSE aceito · MLR em andamento"
+        "evidence": "CHASE 2026 · EMSE 2027 · MLR em andamento"
       },
       {
         "index": "02 / Operação",
@@ -189,19 +193,19 @@
   "background": {
     "kicker": "[05] Sobre",
     "title": "Formação acadêmica",
-    "lead": "Graduação tecnológica, vínculos em grupos de pesquisa e preparação para pós-graduação stricto sensu em Ciência da Computação e Engenharia de Software.",
+    "lead": "Formação de graduação em andamento, vínculos em grupos de pesquisa e preparação para pós-graduação stricto sensu em Ciência da Computação e Engenharia de Software.",
     "facts": [
       {
         "label": "Formação",
-        "value_html": "Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS), Universidade Federal do Cariri (UFCA). <span class=\"fact-note\">Conclusão prevista: 1º semestre de 2027.</span>"
+        "value_html": "Graduando em Análise e Desenvolvimento de Sistemas (ADS) na Universidade Federal do Cariri (UFCA) desde 2023. <span class=\"fact-note\">Previsão de conclusão: abril de 2027.</span>"
       },
       {
         "label": "Grupos de pesquisa",
-        "value_html": "<a class=\"fact-link\" href=\"{{gesid}}\" target=\"_blank\" rel=\"noopener noreferrer\">GESID</a> e <a class=\"fact-link\" href=\"{{padim}}\" target=\"_blank\" rel=\"noopener noreferrer\">PADIM Lab</a>, na UFCA."
+        "value_html": "<a class=\"fact-link\" href=\"{{padim}}\" target=\"_blank\" rel=\"noopener noreferrer\">PADIM Lab</a> e <a class=\"fact-link\" href=\"{{gesid}}\" target=\"_blank\" rel=\"noopener noreferrer\">GESID</a>, na UFCA."
       },
       {
         "label": "Bolsa",
-        "value_html": "Bolsista de iniciação científica (PIBIC/CNPq) conduzindo estudos empíricos em Engenharia de Software."
+        "value_html": "Bolsista PIBIC/CNPq no PADIM Lab / GESID, sob orientação do Prof. Allysson Allex Araújo. <span class=\"fact-note\">Ciclo 1 (09/2025–08/2026): pesquisa qualitativa sobre recrutamento e seleção online pela lente da AART, que originou os estudos CHASE 2026 e EMSE 2027. Ciclo 2 (09/2026–presente): Revisão Multivocal da Literatura com protocolo híbrido auditável humano-LLM e artefatos abertos de reprodutibilidade.</span>"
       },
       {
         "label": "Certificação",
@@ -209,27 +213,27 @@
       },
       {
         "label": "Interesses",
-        "value_html": "Engenharia de Software Empírica · Métodos Qualitativos de Pesquisa · Síntese de Evidências · Ciência Aberta · Soberania Digital."
+        "value_html": "Engenharia de Software Empírica · Fatores Humanos em Engenharia de Software · Métodos Qualitativos de Pesquisa · Síntese de Evidências (MLR) · Ciência Aberta · Fluxos de pesquisa reprodutíveis."
       }
     ]
   },
   "contact": {
     "kicker": "[06] Contato",
     "title": "Entre em contato",
-    "lead": "Disponível para colaborações em pesquisa, contato com programas de pós-graduação e projetos pontuais de engenharia de dados, automação em Python e infraestrutura de pesquisa sob escopo fechado.",
-    "services_label": "Serviços e escopo",
+    "lead": "Aberto a colaborações em pesquisa, contatos com programas de pós-graduação e trabalho técnico em engenharia de dados, automação em Python e infraestrutura de pesquisa.",
+    "services_label": "Serviços",
     "services_arrow": "→",
-    "services_kicker": "Escopo fechado",
+    "services_kicker": "Trabalho técnico",
     "services_summary": "Pipelines em Python, dados bibliográficos/Open Science e micro-APIs em Flask.",
     "links_aria": "Perfis externos",
     "copy_email": "Copiar",
     "copied_email": "Copiado"
   },
   "footer": {
-    "status": "Pesquisador PIBIC/CNPq · UFCA"
+    "status": "PADIM Lab · GESID · UFCA"
   },
   "services": {
-    "page_title": "Engenharia de dados sob escopo | Gabriel V. Silva",
+    "page_title": "Engenharia de dados sob escopo | Gabriel Vasconcelos",
     "meta_description": "Engenharia de dados, empacotamento de dados bibliográficos e micro-APIs em Flask para grupos de pesquisa e pequenas equipes, sob escopo fechado.",
     "og_title": "Engenharia de dados e infraestrutura de pesquisa sob escopo",
     "og_description": "Python · pytest · GitHub Actions · Flask · Zenodo",
@@ -239,7 +243,7 @@
     "skip_link": "Ir para o conteúdo",
     "nav": {
       "aria_label": "Navegação de serviços",
-      "brand_aria": "Gabriel V. Silva, voltar ao perfil acadêmico",
+      "brand_aria": "Gabriel Vasconcelos, voltar ao perfil acadêmico",
       "home": "Perfil acadêmico",
       "offers": "Ofertas",
       "boundaries": "Escopo",
@@ -311,7 +315,7 @@
             "Empacotamento pronto para Zenodo, incluindo CITATION.cff"
           ],
           "timing": "5 a 10 dias úteis",
-          "proof": "CHASE 2026 · EMSE (aceito) · MLR em andamento"
+          "proof": "CHASE 2026 · EMSE 2027 · MLR em andamento"
         },
         "flask": {
           "index": "03 / Oferta",
@@ -358,7 +362,7 @@
       "copy_copied": "Copiado"
     },
     "footer": {
-      "status": "Pesquisador PIBIC/CNPq · UFCA"
+      "status": "Engenharia de Dados e Infraestrutura de Pesquisa · Brasil"
     }
   }
 }
