@@ -12,8 +12,8 @@
     "aria_label": "Navegação principal",
     "brand_aria": "Gabriel Vasconcelos, voltar ao topo",
     "links": [
-      { "href": "#research", "label": "Abordagem" },
       { "href": "#publications", "label": "Publicações" },
+      { "href": "#research", "label": "Abordagem" },
       { "href": "#project", "label": "Software" },
       { "href": "#capabilities", "label": "Métodos" },
       { "href": "#background", "label": "Sobre" },
@@ -28,11 +28,11 @@
   "hero": {
     "kicker": "Pesquisador / Brasil",
     "role": "Bolsista PIBIC/CNPq · Engenharia de Software Empírica",
-    "statement": "Investigo como métodos empíricos e qualitativos produzem conhecimento fundamentado sobre Engenharia de Software. Meu trabalho combina estudos baseados em entrevistas, síntese de evidências e software automatizado de pesquisa.",
+    "statement": "Estudo como a investigação empírica e qualitativa faz avançar o conhecimento em Engenharia de Software. Meu trabalho combina pesquisas baseadas em entrevistas, síntese da literatura e o desenvolvimento de ferramentas de software para automação da pesquisa.",
     "focus_aria": "Áreas centrais",
     "focus": [
-      "Reflexive Thematic Analysis",
-      "Pesquisa Qualitativa · Síntese de Evidências (MLR) e Ciência Aberta",
+      "Análise Temática Reflexiva",
+      "Revisão Multivocal da Literatura",
       "Python · Flask · Linux"
     ],
     "cta_primary": "Publicações",
@@ -52,7 +52,7 @@
         "link_label": "DOI"
       },
       "emse": {
-        "title": "EMSE 2027",
+        "title": "EMSE · Acesso Aberto",
         "text": "Artigo de primeiro autor em acesso aberto na Empirical Software Engineering, Springer Nature (publicado online em dez/2026).",
         "link_label": "DOI"
       },
@@ -64,7 +64,7 @@
     }
   },
   "approach": {
-    "kicker": "[01] Abordagem",
+    "kicker": "[02] Abordagem",
     "title": "Orientação de pesquisa",
     "lead": "Compreender como escolhas metodológicas moldam o que conseguimos observar, interpretar e afirmar sobre fenômenos de Engenharia de Software.",
     "items": [
@@ -83,7 +83,7 @@
     ]
   },
   "publications": {
-    "kicker": "[02] Publicações",
+    "kicker": "[01] Publicações",
     "title": "Publicações e manuscritos",
     "lead": "Publicações revisadas por pares e estudos secundários em andamento.",
     "status_labels": {
@@ -95,7 +95,9 @@
       "doi": "DOI",
       "arxiv": "arXiv",
       "study_page": "Página do estudo",
-      "zenodo": "Dados no Zenodo"
+      "zenodo": "Dados no Zenodo",
+      "repository": "Repositório",
+      "researchgate": "ResearchGate"
     },
     "items": {
       "emse2026": {

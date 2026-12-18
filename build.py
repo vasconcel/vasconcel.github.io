@@ -180,8 +180,9 @@ def render_page(template: str, site: dict, loc: dict, lang: str) -> str:
     proof_html = []
     for item in site["proof"]:
         copy = loc["proof"]["items"][item["id"]]
+        item_class = ' class="proof-item--featured"' if item.get("featured") else ""
         proof_html.append(
-            "<li>\n"
+            f"<li{item_class}>\n"
             f"            <strong>{esc(copy['title'])}</strong>\n"
             f"            <span>{esc(copy['text'])}</span>\n"
             f'            <a class="link-arrow" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(copy["link_label"])} ↗</a>\n'

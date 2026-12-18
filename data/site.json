@@ -16,13 +16,14 @@
   ],
   "proof": [
     {
+      "id": "emse",
+      "featured": true,
+      "url": "https://doi.org/10.1007/s10664-026-11020-0"
+    },
+    {
       "id": "chase",
       "title": "CHASE 2026",
       "url": "https://doi.org/10.1145/3794860.3794899"
-    },
-    {
-      "id": "emse",
-      "url": "https://doi.org/10.1007/s10664-026-11020-0"
     },
     {
       "id": "datawashes",
@@ -62,9 +63,12 @@
       "status_type": "published",
       "year": "2025",
       "title": "An Overview of the dataWASHES Project and Its Relation to University Extension at UFCA",
-      "url": "",
+      "url": "https://www.researchgate.net/publication/399740661_Uma_Visao_Geral_sobre_o_Projeto_dataWASHES_e_sua_Relacao_com_a_Extensao_Universitaria_na_UFCA",
       "authors_html": "José Victor Lima Gonçalves, <strong>Gabriel Vasconcelos</strong>, José Antônio de Souza Neto, Davi Viana dos Santos, and Allysson Allex Araújo.",
-      "links": []
+      "links": [
+        { "key": "researchgate", "url": "https://www.researchgate.net/publication/399740661_Uma_Visao_Geral_sobre_o_Projeto_dataWASHES_e_sua_Relacao_com_a_Extensao_Universitaria_na_UFCA" },
+        { "key": "repository", "url": "https://github.com/gesid/dataWASHES" }
+      ]
     },
     {
       "id": "mlr2026",
